@@ -58,4 +58,8 @@ OpenJDK Runtime Environment Temurin-25.0.1+8 (build 25.0.1+8-LTS)
 OpenJDK 64-Bit Server VM Temurin-25.0.1+8 (build 25.0.1+8-LTS, mixed mode, sharing)
 javac 25.0.1
 ```
-
+-------
+Borrar .tar
+```bash
+sudo rm /usr/lib/jvm/OpenJDK25U-jdk_x64_linux_hotspot_25.0.1_8.tar.gz
+```
